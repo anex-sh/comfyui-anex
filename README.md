@@ -39,7 +39,7 @@ ComfyUI starts, so 4K appears once anex.sh offers it.
 Search for "anex.sh video" in ComfyUI-Manager, or run
 `comfy node install comfyui-anex`. To install by hand, put this folder in
 `ComfyUI/custom_nodes/` (for example
-`git clone https://github.com/Mitoncz/comfyui-anex ComfyUI/custom_nodes/comfyui-anex`)
+`git clone https://github.com/anex-sh/comfyui-anex ComfyUI/custom_nodes/comfyui-anex`)
 and restart ComfyUI. It needs nothing beyond ComfyUI's own packages.
 
 The nodes are under "anex.sh/video" in the node library. Three ready
